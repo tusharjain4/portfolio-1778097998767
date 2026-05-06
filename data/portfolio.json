@@ -1,0 +1,113 @@
+{
+  "name": "Pooja R. Sonar",
+  "role": "Software Developer",
+  "tagline": "A Full-stack Software Developer specializing in robust real-time systems, MERN stack solutions, and AI-powered platforms.",
+  "about": "Pooja R. Sonar is a Software Developer with a robust background in full-stack web development, specializing in real-time systems and AI integration. Leveraging expertise in the MERN stack, Next.js, and cloud technologies such as Azure Cosmos DB, she consistently delivers scalable and efficient applications. Notable achievements include an AI-powered gamified coding platform and a real-time telemetry system that boasts 99.9% uptime. A recognized hackathon prize-winner, Pooja is a driven and adaptable developer passionate about building innovative solutions and collaborating on impactful projects.",
+  "experience": 1,
+  "currentRole": "Software Development Engineer Intern",
+  "highlights": [
+    "Architected real-time telemetry system (10K+ readings/min) with 99.9% uptime.",
+    "Developed AI-powered, gamified coding platform leveraging Gemini's API.",
+    "Built scalable Next.js and TypeScript dashboards for 50+ sensor cards.",
+    "Implemented RabbitMQ message-driven flows for robust asynchronous tasks.",
+    "Secured 3rd place in a Hackathon organized by GDSC ADGITM."
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "skills": [
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "C++",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Core CS",
+      "skills": [
+        "Data Structures & Algorithms",
+        "Object-Oriented Programming"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "skills": [
+        "React",
+        "Next.js",
+        "Redux",
+        "Tailwind CSS",
+        "MUI"
+      ]
+    },
+    {
+      "name": "Backend",
+      "skills": [
+        "Node.js",
+        "Express",
+        "Java",
+        "Spring",
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "Realtime",
+      "skills": [
+        "WebSockets",
+        "Socket.IO",
+        "MQTT",
+        "SSE",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "name": "Cloud",
+      "skills": [
+        "Azure (Container Apps, Cosmos DB)",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "Tools",
+      "skills": [
+        "Git/GitHub",
+        "Postman"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AccessAI - CodeQuest (MERN)",
+      "description": "Engineered an AI-powered, gamified coding preparation platform designed to enhance user learning of programming languages. Features include multi-language support and AI-driven assistance powered by Gemini's API.",
+      "tech": [
+        "Solidity",
+        "JavaScript",
+        "CSS",
+        "React",
+        "Gemini's API",
+        "MongoDB",
+        "Express",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "Chess.com Backend Clone (MERN)",
+      "description": "Developed a comprehensive backend clone replicating core chess gameplay functionalities. Implemented Socket.IO for real-time synchronization of moves, game clocks, and match events (e.g., resignations, draws). Designed robust RESTful Express APIs incorporating JWT authentication, Role-Based Access Control (RBAC), and rate limiting.",
+      "tech": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node.js",
+        "Socket.IO",
+        "JWT",
+        "RBAC",
+        "CORS"
+      ]
+    }
+  ],
+  "contact": {
+    "email": "poojasonar671@gmail.com",
+    "linkedin": "https://linkedin.com/in/poojarsonar",
+    "github": "https://github.com/poojarsonar"
+  }
+}
